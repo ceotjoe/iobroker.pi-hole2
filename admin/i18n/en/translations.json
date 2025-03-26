@@ -1,0 +1,8 @@
+{
+	"pi-hole2 adapter settings": "Adapter settings for pi-hole2",
+	"Pi-hole IP": "Pi-hole IP",
+	"Pi-hole Token or Password": "Pi-hole Token or Password",
+	"Polling Interval": "Polling Interval",
+	"HTTPS": "HTTPS",
+	"Accept all certificates?": "Accept all certificates?"
+}

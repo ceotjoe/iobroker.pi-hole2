@@ -1,0 +1,31 @@
+{
+	"i18n": true,
+	"type": "panel",
+	"items": {
+		"piholeIP": {
+			"type": "text",
+			"label": "Pi-hole IP",
+			"newLine": false
+		},
+		"piholeToken": {
+			"type": "text",
+			"label": "Pi-hole Token or Password",
+			"newLine": true
+		},
+		"piholeRenew": {
+			"type": "text",
+			"label": "Polling Interval",
+			"newLine": true
+		},
+		"piholeHttps": {
+			"type": "checkbox",
+			"label": "HTTPS?",
+			"newLine": true
+		},
+		"piholeAllCerts": {
+			"type": "checkbox",
+			"label": "Accept all certificates?",
+			"newLine": true
+		}
+	}
+}

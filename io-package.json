@@ -1,0 +1,91 @@
+{
+    "common": {
+        "name": "pi-hole2",
+        "version": "0.0.1",
+        "news": {
+            "0.0.1": {
+                "en": "initial release",
+                "de": "Erstveröffentlichung",
+                "ru": "Начальная версия",
+                "pt": "lançamento inicial",
+                "nl": "Eerste uitgave",
+                "fr": "Première version",
+                "it": "Versione iniziale",
+                "es": "Versión inicial",
+                "pl": "Pierwsze wydanie",
+                "uk": "Початкова версія",
+                "zh-cn": "首次出版"
+            }
+        },
+        "titleLang": {
+            "en": "pi-hole2",
+            "de": "Pi-Hole2",
+            "ru": "pi-hole2",
+            "pt": "Pi-HOLE2",
+            "nl": "pi-hole2",
+            "fr": "pi-hole2",
+            "it": "pi-hole2",
+            "es": "Pi-Hole2",
+            "pl": "pi-hole2",
+            "uk": "Pi-Hole2",
+            "zh-cn": "pi-hole2"
+        },
+        "desc": {
+            "en": "Rewrite of pi-hole adapter",
+            "de": "Schreiben Sie das Pi-Loch-Adapter um",
+            "ru": "Переписать адаптер PI-Hole",
+            "pt": "Reescrever o adaptador de orifício PI",
+            "nl": "Herschrijven van pi-hole adapter",
+            "fr": "Réécriture de l'adaptateur Pi-Hole",
+            "it": "Riscrivi dell'adattatore PI-Hole",
+            "es": "Reescribir el adaptador PI-Hole",
+            "pl": "Przepisz adapter pi-hole",
+            "uk": "Переписати адаптера Pi-Hole",
+            "zh-cn": "重写Pi-Hole适配器"
+        },
+        "authors": [
+            "ceotjoe <jholzapfel@me.com>"
+        ],
+        "keywords": [
+            "ioBroker",
+            "template",
+            "Smart Home",
+            "home automation"
+        ],
+        "licenseInformation": {
+            "type": "free",
+            "license": "MIT"
+        },
+        "platform": "Javascript/Node.js",
+        "icon": "pi-hole2.png",
+        "enabled": true,
+        "extIcon": "https://raw.githubusercontent.com/ceotjoe/ioBroker.pi-hole2/main/admin/pi-hole2.png",
+        "readme": "https://github.com/ceotjoe/ioBroker.pi-hole2/blob/main/README.md",
+        "loglevel": "info",
+        "tier": 3,
+        "mode": "daemon",
+        "type": "infrastructure",
+        "compact": true,
+        "connectionType": "local",
+        "dataSource": "poll",
+        "adminUI": {
+            "config": "json"
+        },
+        "dependencies": [
+            {
+                "js-controller": ">=6.0.11"
+            }
+        ],
+        "globalDependencies": [
+            {
+                "admin": ">=7.0.23"
+            }
+        ]
+    },
+    "native": {
+        "piholeHttps": false,
+        "piholeRenew": "60"
+    },
+    "objects": [],
+    "instanceObjects": []
+}
